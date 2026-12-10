@@ -66,6 +66,7 @@ These are results for this dataset and this fixed split, not a guarantee of real
 
 ## Run on Windows
 
+0. Extract the ZIP File from the directory
 1. Install Python 3.10 or newer and ensure the Python launcher `py` works.
 2. Extract the ZIP file.
 3. Double-click `run_app.bat`.
