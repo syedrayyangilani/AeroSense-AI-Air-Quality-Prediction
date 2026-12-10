@@ -76,7 +76,7 @@ py -m pip install -r requirements.txt
 ```
 
 5. Double-click `run_app.bat` again.
-6. Open **http://127.0.0.1:8000** in your browser.
+6. Open **http://127.0.0.1:8001** in your browser.
 
 The app runs locally; it does not require a cloud account or internet connection after dependencies are installed.
 
@@ -115,8 +115,3 @@ Open `notebooks/Air_Quality_Classification_Project.ipynb` and select **Kernel �
 - Syed Rayyan Gilani — SAP ID: `70176570`
 - Aliyan Tanveer Baig — SAP ID: `70176446`
 - Section: BSAI-5A
-
-## Reference
-
-Project structure and academic workflow were informed by the public repository:
-[Telecom Customer Churn Prediction](https://github.com/SyedHussainAbbas6529/Telecom-Customer-Churn-Prediction)
