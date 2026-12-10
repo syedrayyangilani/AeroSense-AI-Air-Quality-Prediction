@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AeroSense AI | Air Quality Prediction</title><link rel="stylesheet" href="/style.css"></head>
+<body><div class="shell">
+<aside class="sidebar"><div class="brand"><span class="brand-mark">A</span><div><b>AeroSense</b><small>AI AIR QUALITY LAB</small></div></div>
+<nav><a class="active" href="#predict">◈ &nbsp; Prediction</a><a href="#performance">▥ &nbsp; Model performance</a><a href="#about">ⓘ &nbsp; About project</a></nav>
+<div class="side-note"><span class="pulse"></span> Local prediction engine<br><small>Runs on your computer</small></div>
+<div class="team"><small>ACADEMIC PROJECT</small><b>BS Artificial Intelligence</b><span>Syed Rayyan Gilani</span><span>Aliyan Tanveer Baig</span><small>BSAI-5A</small></div></aside>
+<main>
+<header class="top"><div><span class="eyebrow">MACHINE LEARNING • MULTICLASS CLASSIFICATION</span><h1>Air Quality <em>Intelligence</em></h1><p>Estimate an air-quality category from environmental and pollutant measurements.</p></div><span class="local">● LOCAL MODEL</span></header>
+<section class="stats" id="performance"><div class="stat"><small>DATASET RECORDS</small><b id="rows">—</b><span>Environmental observations</span></div><div class="stat"><small>MODEL ACCURACY</small><b id="accuracy">—</b><span>Held-out test set</span></div><div class="stat"><small>MACRO F1-SCORE</small><b id="f1">—</b><span>Across all categories</span></div><div class="stat"><small>SELECTED MODEL</small><b class="model-name" id="model">—</b><span>Chosen by 5-fold CV</span></div></section>
+<section class="panel" id="predict"><div class="panel-head"><div><span class="eyebrow">LIVE INFERENCE</span><h2>Environmental input</h2><p>Enter the nine measurements, then run the classifier.</p></div><button id="sample" class="quiet">Load sample values ↗</button></div>
+<form id="prediction-form"><div class="field-grid" id="fields"></div><div class="actions"><button type="reset" class="quiet">Reset values</button><button type="submit" class="primary" id="submit">Predict air quality <span>→</span></button></div></form>
+<div id="result" class="result hidden"><div class="result-top"><div><span class="eyebrow">MODEL OUTPUT</span><h2 id="class-name">—</h2><p id="result-note"></p></div><span class="result-icon">✳</span></div><div class="prob-title">CLASS PROBABILITIES</div><div id="probabilities"></div></div>
+</section>
+<section class="panel about" id="about"><span class="eyebrow">PROJECT OVERVIEW</span><h2>From measurements to classification</h2><p>This system uses the supplied 5,000-row dataset. The target is <b>Air Quality</b>; the input features are temperature, humidity, pollutant measurements, proximity to industrial areas, and population density.</p><div class="chips"><span>Python</span><span>Scikit-learn</span><span>FastAPI</span><span>HTML / CSS / JS</span><span>Jupyter Notebook</span></div><p class="disclaimer">This is an educational machine-learning estimate. It is not a regulatory monitor, health assessment, or substitute for official air-quality readings.</p></section>
+<footer>AeroSense AI <span>Local academic project • No cloud account required</span></footer></main></div><script src="/app.js"></script></body></html>
